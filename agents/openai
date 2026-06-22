@@ -1,0 +1,8 @@
+interface:
+  display_name: "ADHS Ernaehrungs Planer"
+  short_description: "Erstellt ADHS-freundliche Essensplaene, Einkaufslisten, Vorrats-Systeme und Routinen fuer Erwachsene."
+  default_prompt: "Erstelle einen ADHS-freundlichen Ernaehrungsplan mit einfachen naechsten Schritten."
+policy:
+  allow_implicit_invocation: true
+dependencies:
+  tools: []
